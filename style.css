@@ -1,0 +1,181 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background:#3498db27;
+    margin-top: 100px;
+    padding: 20px;
+    color: #333;
+}
+
+h1 {
+    font-size: 40px;
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 50px;
+}
+
+.BOX1 {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: auto;
+   
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+th {
+    background: #3498db;
+    color: #fff;
+    padding: 10px;
+    text-align: left;
+    width: 25%;
+}
+
+td {
+    padding: 10px;
+    background: #f9f9f9;
+}
+
+
+input[type="text"],
+input[type="email"],
+select {
+    width: 95%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    
+}
+
+select{
+    width: 99%;
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus {
+    border: 2px solid #3498db;
+}
+
+input[type="radio"] {
+    margin-right: 5px;
+}
+
+
+#submit {
+    background: #3498db;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+  
+}
+
+#submit:hover {
+    background: #2980b9;
+     transform: translateY(-2px);
+}
+
+.BOX2 {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    max-width: 800px;
+    margin: 30px auto;
+    display: none;
+   
+   
+
+   
+}
+
+.BOX2 table th {
+    background: #3498db;
+    color: #fff;
+    text-align: center;
+}
+
+.BOX2 table td {
+    text-align: center;
+    padding: 10px;
+}
+
+
+.BOX2 button {
+    background: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.BOX2 button:hover {
+    background: #c0392b;
+}
+
+.vi{
+    background: #3498db;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+   
+}
+
+.vi:hover{
+    background: #2980b9;
+    transform: translateY(-2px);
+}
+
+.butt{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    
+}
+
+.back{
+    position: relative;
+    background: #3498db;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+    height: 10px;
+    width: 20px;
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    top: 3px;
+  
+
+}
+
+.back p{
+    margin-top: -5px;
+    margin-left: -6px;
+}
+
+.back:hover{
+    background: #2980b9;
+     transform: translateY(-2px);
+}
